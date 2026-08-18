@@ -3,13 +3,13 @@
 Python 3.10 or newer is required.
 
 ```bash
-pip install strathmark
-pip install "strathmark[api]"       # FastAPI and Uvicorn
-pip install "strathmark[ml]"        # optional residual tooling
-pip install "strathmark[db]"        # Supabase helpers
-pip install "strathmark[llm]"       # narrative-only Ollama/Gemini features
-pip install "strathmark[dev]"       # tests and Ruff
+python -m pip install "strathmark @ git+https://github.com/SquirmyWormy275/STRATHMARK.git@v2.0.0"
+python -m pip install "strathmark[api] @ git+https://github.com/SquirmyWormy275/STRATHMARK.git@v2.0.0"
 ```
+
+Version 2.0.0 is published as the immutable `v2.0.0` Git tag and GitHub release;
+there is no PyPI distribution for this version. High-assurance consumers may pin the
+exact release commit. Optional extras are `api`, `ml`, `db`, `llm`, and `dev`.
 
 The V2 NumPy/Pandas core and validated JSON artifact are in the base wheel. Installing
 `ml` does not activate a residual model; promotion evidence and a compatible artifact
